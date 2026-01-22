@@ -1,0 +1,35 @@
+﻿@model UpdateWorkerVM
+<div class="container">
+<form method="post">
+
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" type="Name" class="form-control" placeholder="Name">
+            <span asp-validation-for="Name"></span>
+    </div>
+        <div class="form-group">
+            <label asp-for="Description">Description</label>
+            <input asp-for="Description" class="form-control" placeholder="Description">
+            <span asp-validation-for="Description"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="ImageFile">ImageFile</label>
+            <input asp-for="ImageFile" class="form-control" placeholder="ImageFile">
+            <span asp-validation-for="ImageFile"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="DesignationId">Designation</label>
+            <select class="form-control">
+                @foreach (Designation designation in Model.Designations)
+                {
+                    <option value="@designation.Id">@designation.Name</option>
+                }
+
+            </select>
+        </div>
+
+
+    <button asp-controller="Designation" asp-action="Update" type="submit" class="btn btn-primary">Submit</button>
+    <button asp-controller="Designation" asp-action="Index" class="btn btn-primary">Cancel</button>
+</form>
+</div>

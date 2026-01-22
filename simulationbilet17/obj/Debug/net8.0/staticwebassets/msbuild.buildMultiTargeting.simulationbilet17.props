@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\simulationbilet17.props" />
+</Project>

@@ -1,0 +1,14 @@
+﻿@model Designation
+<div class="container">
+<form method="post">
+   
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" type="Name" class="form-control" placeholder="Name">
+            <span asp-validation-for="Name"></span>
+    </div>
+   
+    <button asp-controller="Designation" asp-action="Create" type="submit" class="btn btn-primary">Submit</button>
+    <button asp-controller="Designation" asp-action="Index"  class="btn btn-primary">Cancel</button>
+</form>
+</div>
